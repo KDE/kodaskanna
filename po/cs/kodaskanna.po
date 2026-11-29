@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kodaskanna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 01:00+0000\n"
-"PO-Revision-Date: 2026-07-27 23:49+0200\n"
+"PO-Revision-Date: 2026-11-27 02:16+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -56,7 +56,7 @@ msgstr "Autor"
 #: src/app/main.cpp:45
 #, kde-format
 msgid "Image file to open. When URL is -, read standard input."
-msgstr ""
+msgstr "Soubor obrázku k otevření. Pokud je URL -, načte se standardní vstup."
 
 #: src/app/main.cpp:46
 #, kde-format
