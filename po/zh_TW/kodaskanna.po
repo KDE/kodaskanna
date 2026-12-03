@@ -4,13 +4,13 @@
 # This file is distributed under the same license as the kodaskanna package.
 # Automatically generated, 2022.
 #
-# SPDX-FileCopyrightText: 2024 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2024, 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kodaskanna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 01:00+0000\n"
-"PO-Revision-Date: 2024-12-30 17:13+0900\n"
+"PO-Revision-Date: 2026-12-02 17:08+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 24.12.0\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -58,7 +58,7 @@ msgstr "作者"
 #: src/app/main.cpp:45
 #, kde-format
 msgid "Image file to open. When URL is -, read standard input."
-msgstr ""
+msgstr "要開啟的影像檔案。URL 是 - 的時候，從標準輸入讀取。"
 
 #: src/app/main.cpp:46
 #, kde-format
@@ -160,7 +160,7 @@ msgstr "成功掃描影像中的條碼。"
 #: src/purposeplugin/launchjob.cpp:34
 #, kde-format
 msgid "Need one URL."
-msgstr "需要提供一個網址。"
+msgstr "需要提供一個 URL。"
 
 #: src/purposeplugin/launchjob.cpp:43
 #, kde-format
