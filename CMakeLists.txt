@@ -55,8 +55,8 @@ set_package_properties(ZXing PROPERTIES
 )
 
 ecm_set_disabled_deprecation_versions(
-    QT 6.10
-    KF 6.29
+    QT 6.12
+    KF 6.33
 )
 
 add_subdirectory(src)
