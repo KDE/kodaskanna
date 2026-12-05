@@ -53,11 +53,12 @@ int main(int argc, char **argv)
     QUrl sourceFileUrl;
     const QStringList positionalArguments = parser.positionalArguments();
     if (positionalArguments.size() > 0) {
-        if (positionalArguments.first() == QLatin1String("-")) {
+        const QString& sourceArgument = positionalArguments.first();
+        if (sourceArgument == QLatin1String("-")) {
             sourceFileUrl = QUrl(QStringLiteral("stdin:/"));
         } else {
             const QString currentPath = QDir::currentPath();
-            sourceFileUrl = QUrl::fromUserInput(positionalArguments.first(), currentPath, QUrl::AssumeLocalFile);
+            sourceFileUrl = QUrl::fromUserInput(sourceArgument, currentPath, QUrl::AssumeLocalFile);
         }
     }
     const bool isOneScanMode = parser.isSet(oneScanOption);
