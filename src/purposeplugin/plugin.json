@@ -35,6 +35,7 @@
                 "Name[sv]": "Friedrich W. H. Kossebau",
                 "Name[tr]": "Friedrich W. H. Kossebau",
                 "Name[uk]": "Friedrich W. H. Kossebau",
+                "Name[uz]": "Friedrich W. H. Kossebau",
                 "Name[zh_CN]": "Friedrich W. H. Kossebau",
                 "Name[zh_TW]": "Friedrich W. H. Kossebau"
             }
@@ -73,6 +74,7 @@
         "Description[tr]": "Kodaskanna ile Veri Kodu Tara",
         "Description[ug]": "Kodaskanna ئارقىلىق سانلىق مەلۇمات كودىنى تارايدۇ",
         "Description[uk]": "Сканувати дата-код за допомогою Kodaskanna",
+        "Description[uz]": "Kodaskanna bilan maʼlumot kodini skanerlaş",
         "Description[zh_CN]": "通过 Kodaskanna 扫描数据码",
         "Description[zh_TW]": "用 Kodaskanna 掃描資料條碼",
         "Icon": "kodaskanna",
@@ -110,6 +112,7 @@
         "Name[sv]": "Kodaskanna",
         "Name[tr]": "Kodaskanna",
         "Name[uk]": "Kodaskanna",
+        "Name[uz]": "Kodaskanna",
         "Name[zh_CN]": "Kodaskanna",
         "Name[zh_TW]": "Kodaskanna 條碼掃描",
         "X-Purpose-ActionDisplay": "Scan Data Code with Kodaskanna…",
@@ -144,6 +147,7 @@
         "X-Purpose-ActionDisplay[tr]": "Kodaskanna ile Veri Kodu Tara…",
         "X-Purpose-ActionDisplay[ug]": "Kodaskanna ئارقىلىق سانلىق مەلۇمات كودىنى تارايدۇ…",
         "X-Purpose-ActionDisplay[uk]": "Сканувати дата-код за допомогою Kodaskanna…",
+        "X-Purpose-ActionDisplay[uz]": "Kodaskanna bilan maʼlumot kodini skanerlaş…",
         "X-Purpose-ActionDisplay[zh_CN]": "通过 Kodaskanna 扫描数据码...",
         "X-Purpose-ActionDisplay[zh_TW]": "用 Kodaskanna 掃描資料條碼…"
     },
