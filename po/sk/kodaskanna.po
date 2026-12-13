@@ -53,7 +53,7 @@ msgstr "Autor"
 #: src/app/main.cpp:45
 #, kde-format
 msgid "Image file to open. When URL is -, read standard input."
-msgstr ""
+msgstr "Obrázkový súbor na otvorenie. Ak je URL -, číta sa štandardný vstup."
 
 #: src/app/main.cpp:46
 #, kde-format
